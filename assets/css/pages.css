@@ -355,3 +355,29 @@
   justify-content: space-between;
   gap: 16px;
 }
+/* Let grid items shrink below their content width */
+.grid > * {
+  min-width: 0;
+}
+
+@media (max-width: 768px) {
+  .grid-2 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.social-box {
+  min-width: 0;
+}
+
+.social-box .btn {
+  max-width: 100%;
+  white-space: normal;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}
+
+.social-box .btn span:last-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
