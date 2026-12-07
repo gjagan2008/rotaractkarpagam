@@ -1,0 +1,71 @@
+/* ==========================================================================
+   ROTARACT CLUB OF KCE — BRAND DESIGN TOKENS
+   Strict Brand Colour Palette:
+   - Deep Burgundy: #660132
+   - Deep Maroon:   #590429
+   - Champagne Beige: #C6B598
+   - Warm Cream:    #F7E8D3
+   - Muted Rose:    #9F7C7B
+   - Charcoal:      #292329
+   ========================================================================== */
+
+:root {
+  /* Core Palette */
+  --color-burgundy: #660132;
+  --color-maroon: #590429;
+  --color-champagne: #C6B598;
+  --color-cream: #F7E8D3;
+  --color-muted-rose: #9F7C7B;
+  --color-charcoal: #292329;
+
+  /* Editorial Surface Variations (derived strictly from Warm Cream & Charcoal) */
+  --surface-page: #F7E8D3;
+  --surface-paper: #FDF7EE;
+  --surface-parchment: #EEDBC1;
+  --surface-card: #FFFBF4;
+  --surface-dark: #590429;
+  --surface-dark-deep: #43031F;
+
+  /* Borders & Accents */
+  --border-champagne: rgba(198, 181, 152, 0.72);
+  --border-champagne-strong: #C6B598;
+  --border-burgundy-subtle: rgba(102, 1, 50, 0.16);
+
+  /* Text Tokens */
+  --text-primary: #292329;
+  --text-secondary: #53464A;
+  --text-muted: #755A5B;
+  --text-on-dark: #F7E8D3;
+  --text-on-dark-muted: #C6B598;
+
+  /* Semantic Status (harmonized with brand palette) */
+  --status-success-bg: #EEF3E7;
+  --status-success-border: #8FA382;
+  --status-success-text: #2F4724;
+  --status-error-bg: #F9E5E7;
+  --status-error-border: #9F7C7B;
+  --status-error-text: #590429;
+  --status-warning-bg: #F6ECD9;
+  --status-warning-border: #C6B598;
+  --status-warning-text: #660132;
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: 1200px;
+  --container-narrow: 860px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-sm: 0 4px 14px rgba(41, 35, 41, 0.06);
+  --shadow-md: 0 12px 30px rgba(89, 4, 41, 0.1);
+  --shadow-lg: 0 22px 48px rgba(41, 35, 41, 0.16);
+
+  /* Transitions */
+  --transition-base: 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}

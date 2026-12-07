@@ -1,0 +1,357 @@
+/* ==========================================================================
+   PAGE-SPECIFIC STYLES & MULTIVERSE OF STARDOM EDITORIAL HERO
+   ========================================================================== */
+
+.hero-stardom {
+  position: relative;
+  background: radial-gradient(circle at 78% 28%, rgba(198, 181, 152, 0.22) 0%, transparent 45%),
+              radial-gradient(circle at 18% 82%, rgba(159, 124, 123, 0.2) 0%, transparent 42%),
+              linear-gradient(142deg, #43031F 0%, #660132 52%, #590429 100%);
+  color: var(--color-cream);
+  padding: 68px 0 76px;
+  border-bottom: 3px solid var(--color-champagne);
+  overflow: hidden;
+}
+
+.hero-stardom-grid {
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  gap: 44px;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-stardom h1 {
+  color: var(--color-cream);
+  margin-bottom: 18px;
+}
+
+.hero-stardom .lead {
+  color:rgba(247, 232, 211, 0.88);
+  margin-bottom: 28px;
+}
+
+.hero-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 32px;
+}
+
+.hero-meta-strip {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(198, 181, 152, 0.35);
+}
+
+.hero-meta-item strong {
+  display: block;
+  font-size: 0.74rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-champagne);
+  margin-bottom: 3px;
+}
+
+.hero-meta-item span {
+  font-size: 0.94rem;
+  color: var(--color-cream);
+}
+
+/* Framed Original Multiverse of Stardom Poster */
+.hero-poster-frame {
+  background-color: var(--color-cream);
+  border: 2px solid var(--color-champagne);
+  border-radius: var(--radius-lg);
+  padding: 12px;
+  box-shadow: var(--shadow-lg);
+  max-width: 500px;
+  width: 100%;
+  justify-self: end;
+}
+
+.hero-poster-inner {
+  border: 1px solid rgba(198, 181, 152, 0.85);
+  border-radius: var(--radius-md);
+  padding: 6px;
+  background-color: var(--color-cream);
+}
+
+.hero-poster-img {
+  width: 100%;
+  height: auto;
+  max-height: 540px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+  border-radius: var(--radius-sm);
+}
+
+/* Warm Cream Theme Card Variant (Brand Colour Swap Specification) */
+.stardom-emblem-card {
+  position: relative;
+  background: var(--color-cream);
+  color: var(--color-burgundy);
+  border: 2px solid var(--color-champagne);
+  border-radius: var(--radius-lg);
+  padding: 34px 28px;
+  box-shadow: var(--shadow-md);
+  text-align: center;
+}
+
+.orbital-ring {
+  width: 210px;
+  height: 210px;
+  margin: 0 auto 22px;
+  border-radius: 50%;
+  border: 1.5px solid var(--color-burgundy);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background: radial-gradient(circle, rgba(198, 181, 152, 0.22) 0%, transparent 70%);
+}
+
+.orbital-ring::before {
+  content: '';
+  position: absolute;
+  inset: -12px;
+  border-radius: 50%;
+  border: 1px dashed var(--color-champagne);
+  animation: slowOrbit 28s linear infinite;
+}
+
+.orbital-ring::after {
+  content: '✦';
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: var(--color-burgundy);
+  font-size: 1rem;
+  background: var(--color-cream);
+  padding: 0 6px;
+}
+
+@keyframes slowOrbit {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.orbital-core {
+  padding: 18px;
+}
+
+.orbital-year {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-burgundy);
+  margin-bottom: 6px;
+}
+
+.orbital-theme {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--color-burgundy);
+  line-height: 1.15;
+}
+
+.installation-pill {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 7px 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-champagne);
+  background: var(--surface-paper);
+  font-size: 0.82rem;
+  color: var(--color-burgundy);
+}
+
+@media (max-width: 1024px) {
+  .hero-stardom-grid {
+    grid-template-columns: 1fr 0.92fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 860px) {
+  .hero-stardom {
+    padding: 52px 0 60px;
+  }
+  .hero-stardom-grid {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+  .hero-poster-frame {
+    justify-self: center;
+    max-width: 440px;
+  }
+  .hero-poster-img {
+    max-height: none;
+  }
+}
+
+@media (max-width: 540px) {
+  .hero-meta-strip {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Highlights Strip */
+.highlight-card {
+  background: var(--surface-card);
+  border: 1px solid var(--border-champagne);
+  border-radius: var(--radius-md);
+  padding: 26px 24px;
+  position: relative;
+}
+
+.highlight-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 24px;
+  right: 24px;
+  height: 3px;
+  background: var(--color-burgundy);
+  border-radius: 0 0 3px 3px;
+}
+
+.highlight-label {
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-muted-rose);
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.highlight-value {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--color-burgundy);
+  margin-bottom: 8px;
+}
+
+/* Team Cards */
+.team-card .card-media {
+  aspect-ratio: 4 / 4;
+}
+
+.team-role {
+  font-size: 0.86rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-muted-rose);
+  margin-bottom: 10px;
+}
+
+/* Detail Pages (Event Details & Project Details) */
+.detail-layout {
+  display: grid;
+  grid-template-columns: 1.35fr 0.9fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.detail-panel {
+  background: var(--surface-card);
+  border: 1px solid var(--border-champagne);
+  border-radius: var(--radius-md);
+  padding: 28px;
+  box-shadow: var(--shadow-sm);
+}
+
+.detail-image-frame {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-champagne);
+  aspect-ratio: 16 / 9;
+  margin-bottom: 24px;
+  background: var(--surface-parchment);
+}
+
+.detail-image-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.detail-list {
+  padding-left: 20px;
+  margin: 0 0 18px;
+}
+
+.detail-list li {
+  margin-bottom: 8px;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 900px) {
+  .detail-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* FAQ Accordion */
+.faq-list {
+  display: grid;
+  gap: 14px;
+}
+
+.faq-item {
+  background: var(--surface-card);
+  border: 1px solid var(--border-champagne);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.faq-question {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  padding: 20px 22px;
+  font-family: var(--font-display);
+  font-size: 1.28rem;
+  font-weight: 700;
+  color: var(--color-burgundy);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+}
+
+.faq-answer {
+  padding: 0 22px 20px;
+  color: var(--text-secondary);
+  display: none;
+  border-top: 1px solid rgba(198, 181, 152, 0.35);
+  padding-top: 14px;
+}
+
+.faq-item.is-open .faq-answer {
+  display: block;
+}
+
+/* Social Cards */
+.social-box {
+  background: rgba(255, 251, 244, 0.08);
+  border: 1px solid rgba(198, 181, 152, 0.5);
+  border-radius: var(--radius-md);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+}
